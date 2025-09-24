@@ -1,0 +1,14 @@
+{
+    "name": "Fragrance of the East",
+    "version": "1.0.0",
+    "author": "khadija Fawzi",
+    "description": "قالب عطور عصري للمتاجر الإلكترونية",
+    "license": "Commercial",
+    "homepage": "https://www.example.com",
+    "support": "support@example.com",
+    "tags": [
+        "modern",
+        "responsive",
+        "ecommerce"
+    ]
+}

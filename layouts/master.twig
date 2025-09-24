@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page.title }} | {{ store.name }}</title>
+
+    {# تحميل ملفات CSS الأساسية #}
+    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
+</head>
+<body>
+    {# الهيدر #}
+    {% include "components/header.twig" %}
+
+    {# محتوى الصفحة #}
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    {# الفوتر #}
+    {% include "components/footer.twig" %}
+</body>
+</html>
